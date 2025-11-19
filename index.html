@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>中国移动桩号生成器</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- 引入SheetJS库用于Excel导出 -->
+    <script src="https://cdn.sheetjs.com/xlsx-0.19.3/package/dist/xlsx.full.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>中国移动桩号生成器</h1>
+        
+        <div class="input-section">
+            <div class="input-group">
+                <label for="baseInput">起始桩号:</label>
+                <input type="text" id="baseInput" placeholder="请输入起始桩号，如：7001100764461057">
+            </div>
+            
+            <div class="input-group">
+                <label for="quantityInput">数量:</label>
+                <input type="number" id="quantityInput" min="1" value="">
+            </div>
+            
+            <div class="input-group">
+                <label for="typeSelect">选择类型:</label>
+                <select id="typeSelect">
+                    <option value="ALTERNATING_FOURWHEEL">ALTERNATING_FOURWHEEL</option>
+                    <option value="DIRECT_FOURWHEEL">DIRECT_FOURWHEEL</option>
+                </select>
+            </div>
+            
+            <div class="input-group">
+                <label for="screenTypeSelect">屏幕类型:</label>
+                <select id="screenTypeSelect">
+                    <option value="欣瑞达非触控屏">欣瑞达-非触控</option>
+                    <option value="欣瑞达触控屏">欣瑞达-触控</option>
+                </select>
+            </div>
+            
+            <button id="generateBtn" class="btn">生成桩号</button>
+        </div>
+        
+        <div class="table-container">
+            <table id="resultTable">
+                <thead>
+                    <tr>
+                        <th>DeviceID</th>
+                        <th>Label</th>
+                        <th>Type</th>
+                        <th>屏幕类型</th>
+                    </tr>
+                </thead>
+                <tbody id="resultBody">
+                    <!-- 生成的桩号将在这里显示 -->
+                </tbody>
+            </table>
+        </div>
+        
+        <div class="export-section">
+            <button id="exportExcelBtn" class="btn">导出Excel</button>
+            <button id="exportCsvBtn" class="btn">导出CSV</button>
+            <button id="clearBtn" class="btn btn-warning">清空数据</button>
+            <button id="historyBtn" class="btn btn-info">历史记录</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

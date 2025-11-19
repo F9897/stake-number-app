@@ -1,0 +1,30 @@
+# 依赖
+node_modules/
+
+# 日志
+*.log
+scheduler-startup.log
+service.log
+
+# 临时文件
+*.tmp
+*.temp
+
+# 压缩文件
+*.zip
+*.tar.gz
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# IDE 文件
+.vscode/
+.idea/
+
+# 内网穿透工具
+ngrok.exe
+ngrok.zip
+
+# 存储目录（不要上传数据）
+!中国移动桩号历史记录存储/

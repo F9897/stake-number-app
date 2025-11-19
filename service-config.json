@@ -1,0 +1,17 @@
+﻿{
+    "workingDirectory":  "C:\\Users\\ADMIN\\Downloads\\deploy-68d64a49320cd75e2b3f52da",
+    "description":  "China Mobile Stake Number Generator Server",
+    "max_memory_restart":  "200M",
+    "nodeOptions":  [
+
+                    ],
+    "max_restarts":  10,
+    "name":  "StakeNumberServer",
+    "env":  {
+                "NODE_ENV":  "production",
+                "PORT":  "3000"
+            },
+    "script":  "C:\\Users\\ADMIN\\Downloads\\deploy-68d64a49320cd75e2b3f52da\\server.js",
+    "min_uptime":  "10s",
+    "log":  "C:\\Users\\ADMIN\\Downloads\\deploy-68d64a49320cd75e2b3f52da\\service.log"
+}

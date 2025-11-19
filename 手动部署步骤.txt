@@ -1,0 +1,30 @@
+🎯 手动部署步骤（最简单）
+
+✅ 准备工作已完成：
+- 本地服务器运行在 http://localhost:3001
+- 内网穿透运行在 https://ydzhuanghao.loca.lt
+- 代码已配置完成
+
+📦 第1步：准备部署文件
+1. 新建一个文件夹，命名为：stake-number-app
+2. 复制以下文件到新文件夹：
+   - index.html
+   - admin.html
+   - script.js
+   - styles.css
+   - README.md
+
+🚀 第2步：部署到 Netlify
+1. 访问：https://app.netlify.com/drop
+2. 将 stake-number-app 文件夹拖拽到页面中
+3. 等待部署完成（30秒）
+4. 复制得到的 Netlify 网址
+
+🎉 第3步：完成！
+- B 用户访问 Netlify 网址即可使用
+- 数据会保存到本地：F:\中国移动桩号历史记录存储
+- 您通过 http://localhost:3001/admin 管理数据
+
+💡 重要：
+不需要上传 package.json、server.js 等服务器文件！
+只需要上传前端文件即可。
